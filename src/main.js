@@ -1,3 +1,5 @@
+import './style.css';
+
 // Global Application State
 let globalRecipes = [];
 let filteredRecipes = [];
